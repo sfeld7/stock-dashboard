@@ -295,6 +295,7 @@ function renderPortfolioBar() {
       <span class="pcheck-box">${checked ? '●' : '○'}</span>
       <span class="pcheck-name">${escHtml(p.name)}</span>
       <span class="pcheck-val">${fmtM(val)}</span>
+      <span class="pcheck-x" onclick="removePortfolio('${p.id}',event)" title="Remove">✕</span>
     </div>`;
   }).join('');
 
