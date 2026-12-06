@@ -128,6 +128,18 @@ async function addPortfolioFromCSV(csvText, fileName) {
   startAutoRefresh();
 }
 
+function removePortfolio(id, e) {
+  e.stopPropagation();
+  portfolios = portfolios.filter(p => p.id !== id);
+  activeIds.delete(id);
+  savePortfolios();
+  applyActivePortfolio();
+  renderPortfolioBar();
+  updateCsvPathLabel();
+  if (portfolio.length) { firstLoad = true; refresh(); }
+  else { buildTable(); buildTiles(); renderSummary(); renderHeroBanner(); renderAccountStrips(); }
+}
+
 function togglePortfolio(id) {
   if (activeIds.has(id)) activeIds.delete(id);
   else activeIds.add(id);
