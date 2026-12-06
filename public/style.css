@@ -71,6 +71,11 @@ html, body { height: 100%; background: var(--bg0); color: var(--text); font-fami
   font-size: 11px; color: var(--dim); font-variant-numeric: tabular-nums;
 }
 .pcheck-item.checked .pcheck-val { color: var(--accent); opacity: 0.75; }
+.pcheck-x {
+  font-size: 11px; color: var(--dim); opacity: 0.7; margin-left: 4px;
+  padding: 2px 4px; border-radius: 3px; line-height: 1; cursor: pointer;
+}
+.pcheck-x:hover { opacity: 1; color: var(--red); background: var(--red-bg); }
 .ptab-add {
   display: flex; align-items: center; gap: 7px;
   padding: 5px 14px; border-radius: 20px;
